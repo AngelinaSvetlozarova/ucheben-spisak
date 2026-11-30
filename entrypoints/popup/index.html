@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Учебен списък</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <span class="badge">МОЕТО УЧЕНЕ</span>
+      <h1>Малко по малко.</h1>
+      <p>Запиши задачите. Отмятай напредъка.</p>
+    </header>
+    <main>
+      <form id="form">
+        <label for="task">Какво ще учиш?</label>
+        <div class="add-row">
+          <input id="task" maxlength="100" placeholder="Напр. преговор по история" autocomplete="off" required />
+          <button id="add" type="submit" disabled>Добави</button>
+        </div>
+      </form>
+      <p id="message" role="status"></p>
+      <div class="list-heading"><h2>Моите задачи</h2><span id="count">0 / 0 готови</span></div>
+      <ul id="list"></ul>
+      <p id="empty">Списъкът е празен. Започни с една задача.</p>
+    </main>
+    <footer>Една задача по-близо до целта.</footer>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
